@@ -1,0 +1,109 @@
+{
+  "id": "story_002_reset_city",
+  "title": "The City That Reset Every Night",
+  "genre": "Sci-Fi / Mystery / Thriller",
+  "target_audience": "Time Loop, Glitch, Sci-Fi Thriller & High-Energy Storytime",
+  "logline": "At midnight, the entire city resets to its exact original state and wipes everyone's memory—except for one teenager who leaves a coded message in a bank vault and gets a reply.",
+  "world_rules": [
+    "Every night at exactly 12:00:00 AM, the city of Oakhaven rewinds to 6:00:00 AM of the same Monday.",
+    "All physical damage, broken windows, and purchases are reverted to default state.",
+    "Living residents awake with zero memory of previous iterations.",
+    "Toby has an anomalous bio-neural implant that prevents circadian memory reset."
+  ],
+  "characters": [
+    {
+      "name": "Toby Miller",
+      "role": "The Runner (Age 17)",
+      "description": "Calculative, agile parkour runner who maps the city loop; has survived 412 consecutive reset iterations."
+    },
+    {
+      "name": "Kaelen Drake",
+      "role": "The Infiltrator (Age 18)",
+      "description": "A rogue maintenance technician stationed beneath the reactor core who breaks the quarantine."
+    }
+  ],
+  "master_story_full": "Every night at exactly midnight, the city of Oakhaven resets. Broken windows snap back into glass. Burned cars polish themselves clean. People wake up in their beds with their memories wiped clean to Monday morning. I am the only person who remembers every single loop. For 412 days, I explored forbidden places: bank vaults, penthouse suites, police archives. On Day 413, I cracked open vault 84 in the central bank and spray-painted: 'I AM AWAKE. ARE YOU?' When the reset triggered at midnight, I raced back to the vault on Day 414. The vault door was repaired, but on the inner wall, written in fresh purple spray paint, was a response: 'MEET ME AT THE TRANSMITTER. WE DON'T HAVE MUCH TIME.' That night I met Kaelen. She wasn't trapped in the city like me—she was the systems engineer who designed the loop. And she told me the horrifying truth: Oakhaven isn't stuck in a time loop. Oakhaven is a containment quarantine. Something alien crashed in the harbor, and the reset is the only thing keeping it from hatching. And today... the reset battery dropped to four percent.",
+  "episodes": [
+    {
+      "part_number": 1,
+      "total_parts": 3,
+      "episode_title": "Part 1: The 412th Loop",
+      "target_duration_sec": 50,
+      "hook": "At 11:59 PM, I broke the bank window. At 12:01 AM, the glass was clean and my coffee was hot.",
+      "narration": "At 11:59 PM, I broke the bank window. At 12:01 AM, the glass was clean and my coffee was hot. My city has been resetting every night at midnight for four hundred and twelve days. Every car wreck repairs itself. Every fire extinguishes. Every single person wakes up thinking it's Monday morning. Nobody remembers anything. Nobody except me. For over a year, I treated the city like a video game with infinite respawns. I learned safe cracking. I learned parkour. I learned every shortcut across the city rooftops. On Day 413, I broke into the underground vault of the central bank and spray-painted five words on the wall: 'I AM AWAKE. ARE YOU?' When the midnight alarm rang, the world went white. And when I ran back to the vault the next morning... someone had written back.",
+      "cliffhanger": "Written in fresh purple paint was a reply: 'MEET ME AT THE TRANSMITTER.' Follow for Part 2.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "At 11:59 PM, I broke the bank window. At 12:01 AM, the glass was clean and my coffee was hot."
+        },
+        {
+          "scene_num": 2,
+          "narration": "My city has been resetting every night at midnight for 412 days, and nobody remembers except me."
+        },
+        {
+          "scene_num": 3,
+          "narration": "I broke into the central bank vault and spray-painted: 'I AM AWAKE. ARE YOU?'"
+        },
+        {
+          "scene_num": 4,
+          "narration": "The world went white, and the next morning someone had written back: 'MEET ME AT THE TRANSMITTER.'"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "total_parts": 3,
+      "episode_title": "Part 2: The Architect",
+      "target_duration_sec": 53,
+      "hook": "She was standing on the radio tower holding a military radio that shouldn't exist in our town.",
+      "narration": "She was standing on the radio tower holding a military radio that shouldn't exist in our town. Her name was Kaelen, and the moment I climbed the ladder, she aimed a flare gun directly at my chest. 'How are you awake?' she demanded. 'The neural pulse suppresses every biological brain in a five-mile radius.' I told her I fell off the harbor bridge on Day 1 and had emergency brain surgery before the loop started. She lowered the flare gun and sighed. Then she dropped the bomb on me: we aren't trapped in a natural time glitch. This entire city is a high-tech quarantine facility. Three years ago, an unknown anomaly crashed in the bay. It consumes matter and expands exponentially every hour. The government couldn't destroy it, so they built a temporal cage around our city to rewind time before it hatches. And then Kaelen showed me her digital scanner.",
+      "cliffhanger": "The screen showed the containment generator battery: three percent remaining. Follow for the finale.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "She was standing on the radio tower holding a military radio that shouldn't exist."
+        },
+        {
+          "scene_num": 2,
+          "narration": "She told me our entire city isn't in a glitch—it's a military quarantine facility."
+        },
+        {
+          "scene_num": 3,
+          "narration": "An anomaly in the bay consumes matter, and rewinding time is the only thing keeping it from hatching."
+        },
+        {
+          "scene_num": 4,
+          "narration": "Then she showed me her scanner: the containment battery was down to three percent."
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "total_parts": 3,
+      "episode_title": "Part 3: The Final Midnight",
+      "target_duration_sec": 55,
+      "hook": "The midnight siren sounded thirty minutes early, and the sky turned blood red.",
+      "narration": "The midnight siren sounded thirty minutes early, and the sky turned blood red. Kaelen sprinted across the rooftops beside me as the streetlights below flickered out one by one. The reset mechanism was dying. For the first time in 413 days, tomorrow was actually coming. We reached the harbor substation at 11:45 PM. The water in the bay wasn't water anymore—it was a pulsing mass of black glass, creeping onto the docks and swallowing shipping containers whole. Kaelen handed me the manual override key: 'One person has to trigger the master pulse from inside the reactor chamber. If you do it, the loop breaks permanently and the city is freed. But you won't be able to leave before the seal closes.' I looked back at the city lights, thought of everyone living oblivious lives... and turned the key.",
+      "cliffhanger": "The seal slammed shut, the sky cracked into blinding white light, and for the first time in 413 days... it was Tuesday.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "The midnight siren sounded thirty minutes early, and the sky turned blood red."
+        },
+        {
+          "scene_num": 2,
+          "narration": "The reset mechanism was dying. For the first time in 413 days, tomorrow was actually coming."
+        },
+        {
+          "scene_num": 3,
+          "narration": "The water in the bay was a pulsing black glass swallowing shipping containers whole."
+        },
+        {
+          "scene_num": 4,
+          "narration": "I turned the master key, the seal slammed shut, and for the first time in 413 days... it was Tuesday."
+        }
+      ]
+    }
+  ]
+}

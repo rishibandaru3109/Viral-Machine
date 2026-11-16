@@ -1,0 +1,103 @@
+{
+  "id": "story_003_unmapped_house",
+  "title": "I Inherited a House That Wasn't on the Map",
+  "genre": "Supernatural Horror / Mystery",
+  "target_audience": "Atmospheric Horror, Abandoned Mystery, Creepy Storytime",
+  "logline": "A teenager inherits an oceanfront estate that appears on zero maps, only to discover rooms containing physical evidence of memories that haven't occurred yet.",
+  "world_rules": [
+    "The estate of Blackwood Point exists in physical space but occupies a blind spot in GPS and GIS satellite scans.",
+    "Each room inside records events on a forward timeline of 24 to 48 hours into the future.",
+    "Once a person witnesses a physical artifact of their future, changing that action causes the house to reconfigure its architecture."
+  ],
+  "characters": [
+    {
+      "name": "Ethan Ward",
+      "role": "Heir (Age 18)",
+      "description": "Curious, skeptical teenager who inherits Blackwood Point from an eccentric uncle."
+    }
+  ],
+  "master_story_full": "When Uncle Silas died, the estate lawyer handed me a brass key and a deed to a property called Blackwood Point. On Google Maps, the coordinates pointed into the middle of the Atlantic ocean. I drove down the coast road anyway, and tucked behind an overgrown wall of brambles was a massive Victorian manor. Inside, the rooms were spotless, but deeply wrong. The kitchen table had a mug of tea still steaming. In the master bedroom, the calendar on the wall was turned to tomorrow's date with a red circle around 3:00 PM. And inside the conservatory, on the marble floor, was a freshly developed Polaroid photo. It showed me, wearing the exact black hoodie I had on, standing in front of the locked library door with blood dripping down my left temple. I turned to run for the front door, but the lock clicked from the outside. And behind me in the shadows, a voice whispered: 'Welcome home, Silas.'",
+  "episodes": [
+    {
+      "part_number": 1,
+      "total_parts": 3,
+      "episode_title": "Part 1: The Ocean Estate",
+      "target_duration_sec": 51,
+      "hook": "The deed was completely legal, but my GPS insisted the house was thirty miles out to sea.",
+      "narration": "The deed was completely legal, but my GPS insisted the house was thirty miles out to sea. When my great-uncle Silas died, he left me Blackwood Point: a twenty-room Victorian manor perched on the coastal cliffs. The tax office had no record of it. Satellite views showed only jagged rocks and crashing waves. Yet when I drove past the abandoned lighthouse at mile marker 14, an iron gate appeared in the fog. The front door was unlocked. Inside, the chandeliers were lit, and the fireplace in the parlor was crackling with fresh cedar. Silas had been dead for six months. I walked into the study and found a leather journal open on the desk. The final entry was written in wet blue ink: 'He will arrive at 4:15 PM wearing black boots and a red backpack.' I looked down at my feet. I was wearing black boots. And my red backpack was on my shoulders.",
+      "cliffhanger": "The final sentence read: 'Do not open the door at the end of the hall.' Follow for Part 2.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "The deed was completely legal, but my GPS insisted the house was thirty miles out to sea."
+        },
+        {
+          "scene_num": 2,
+          "narration": "An iron gate appeared in the fog, and the fireplace in the parlor was crackling with fresh cedar."
+        },
+        {
+          "scene_num": 3,
+          "narration": "The desk journal was written in wet ink: 'He will arrive wearing black boots and a red backpack.'"
+        },
+        {
+          "scene_num": 4,
+          "narration": "The final sentence read: 'Do not open the door at the end of the hall.'"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "total_parts": 3,
+      "episode_title": "Part 2: The Polaroid",
+      "target_duration_sec": 53,
+      "hook": "Every clock in the house was ticking backwards, and the doors were changing places.",
+      "narration": "Every clock in the house was ticking backwards, and the doors were changing places. I tried to walk back to the foyer to leave, but the hallway looped back into the conservatory. On the glass table sat a vintage Polaroid camera, still humming with mechanical warmth. A fresh photograph slid out of the slot. I picked it up with shaking hands. The image showed the exact room I was standing in, but dated tomorrow afternoon. In the photo, I was on my knees, staring in horror at a locked door with blood on my hands. Beside me on the floor was my uncle's silver watch... the watch currently sitting in my pocket. That's when I realized the house didn't follow our timeline. It was pulling tomorrow's events into today. And then, from the ceiling above my head, came the heavy thud of footsteps.",
+      "cliffhanger": "Someone was walking upstairs in heavy work boots. Follow for the finale.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "Every clock in the house was ticking backwards, and the doors were changing places."
+        },
+        {
+          "scene_num": 2,
+          "narration": "A fresh photograph slid out of the Polaroid camera, showing me tomorrow afternoon."
+        },
+        {
+          "scene_num": 3,
+          "narration": "The house was pulling tomorrow's events into today, reconfiguring the rooms around me."
+        },
+        {
+          "scene_num": 4,
+          "narration": "And then, from the ceiling above my head, came the heavy thud of footsteps."
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "total_parts": 3,
+      "episode_title": "Part 3: The Loop Closes",
+      "target_duration_sec": 55,
+      "hook": "I broke down the attic door and found an exact copy of my childhood bedroom.",
+      "narration": "I broke down the attic door and found an exact copy of my childhood bedroom. The blue wallpaper, the model airplanes hanging from strings, the dent in the closet door from when I was seven. Sitting in the rocking chair was an elderly man wrapped in an wool blanket, looking out the window at the ocean. He turned around. His eyes, his nose, his chin... were mine. He smiled weakly and held up an identical brass key: 'You finally made it, Ethan.' He explained that Blackwood Point is a temporal anchor. Every fifty years, the previous occupant grows old and summons their younger self to take over. 'You didn't inherit this house from an uncle,' he whispered as his heartbeat faded. 'You inherited it from yourself.' Outside the window, the fog dissolved. And for the first time, I saw my car at the gate, pulling into the driveway.",
+      "cliffhanger": "I looked down at the driveway, watching myself walk up to the front door fifty years ago.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "I broke down the attic door and found an exact copy of my childhood bedroom."
+        },
+        {
+          "scene_num": 2,
+          "narration": "Sitting in the rocking chair was an elderly man who had my exact face and voice."
+        },
+        {
+          "scene_num": 3,
+          "narration": "'You didn't inherit this house from an uncle. You inherited it from yourself.'"
+        },
+        {
+          "scene_num": 4,
+          "narration": "Outside the window, I watched my own car pull up to the front gate fifty years ago."
+        }
+      ]
+    }
+  ]
+}

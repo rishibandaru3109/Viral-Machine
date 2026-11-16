@@ -1,0 +1,172 @@
+# ==============================================================================
+# Viral Machine / ViralVerse — Root Git Ignore
+# Production Release V1
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment Configurations & Local Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.*
+*.env
+*.env.*
+*.local
+!.env.example
+!**/.env.example
+
+# Credentials & OAuth Tokens
+.credentials/
+backend/.credentials/
+*client_secret*.json
+*oauth_token*.json
+*token*.json
+*credentials*.json
+*.pem
+*.key
+*.cert
+
+# ------------------------------------------------------------------------------
+# 2. Python Environments, Caches & Bytecode
+# ------------------------------------------------------------------------------
+.venv/
+venv/
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ------------------------------------------------------------------------------
+# 3. Node.js & Frontend Build Outputs
+# ------------------------------------------------------------------------------
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+frontend/out/
+frontend/build/
+frontend/.git/
+*.tsbuildinfo
+next-env.d.ts
+
+# ------------------------------------------------------------------------------
+# 4. Large Media, Models, Renders & Binary Assets
+# ------------------------------------------------------------------------------
+# Video renders and footage
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+
+# Audio assets and voiceover renders
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+
+# Subtitle temporary files
+*.ass
+
+# ONNX Models & weights
+*.onnx
+*.bin
+
+# Storage media directories
+backend/storage/audio/
+backend/storage/images/
+backend/storage/videos/
+backend/storage/music/
+backend/storage/footage/
+backend/storage/footage_cache/
+backend/storage/footage_imports/
+backend/storage/assembly_cache/
+backend/storage/models/
+storage/images/
+storage/scripts/
+storage/videos/
+
+# ------------------------------------------------------------------------------
+# 5. Production Runtime State, Databases, Migration Logs & Locks
+# ------------------------------------------------------------------------------
+# Machine-specific lock files & logs
+*.lock
+*.log
+backend/storage/*.lock
+backend/storage/*.log
+backend/storage/cleanup_audit.log
+backend/storage/migration_worker.lock
+
+# Live circuit breakers & monitor state
+backend/storage/circuit_breakers.json
+backend/storage/publishing_monitor_state.json
+
+# Cloud vault migration logs & queue states
+backend/storage/cloud_migration_log.json
+backend/storage/cloud_vault_registry.json
+backend/storage/cloud_sync_queue.json
+backend/storage/migration_service_state.json
+
+# Publishing queues, staging & drafts
+backend/storage/queue.json
+backend/storage/video_registry.json
+backend/storage/scripts/
+backend/storage/milestone_production_result.json
+backend/storage/publishing_staging.json
+backend/storage/publishing_drafts.json
+
+# Runtime analytics & feed history
+backend/storage/bulk_import_jobs.json
+backend/storage/channel_analytics.json
+backend/storage/cleanup_settings.json
+backend/storage/content_calendar.json
+backend/storage/feed_ingestion_history.json
+backend/storage/learning_recommendations.json
+backend/storage/trends_database.json
+backend/storage/trend_feeds.json
+backend/storage/vault_inventory.json
+
+# Runtime generated storyboards
+backend/storage/animation/storyboards.json
+
+# Generated batch stories (Keep seed templates story_001, 002, 003)
+backend/storage/serialized_stories/audit_e2e_*.json
+backend/storage/serialized_stories/story_bulk_*.json
+backend/storage/serialized_stories/story_remote_*.json
+backend/storage/serialized_stories/test_*.json
+
+# ------------------------------------------------------------------------------
+# 6. Scratch, Local Experiments & Temporary Files
+# ------------------------------------------------------------------------------
+scratch/
+*.bak
+*.tmp
+*.temp
+*backup*.json
+!n8n_viralverse_workflow.json
+!n8n_viralverse_workflow_repaired.json
+
+# ------------------------------------------------------------------------------
+# 7. OS & Editor Artifacts
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Viral Machine local production state
+backend/storage/queue.json
+backend/storage/video_registry.json
+backend/storage/milestone_production_result.json
+backend/storage/scripts/
+n8n_viralverse_workflow_backup_phase1.json

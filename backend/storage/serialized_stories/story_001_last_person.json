@@ -1,0 +1,109 @@
+{
+  "id": "story_001_last_person",
+  "title": "The Last Person Who Remembered Me",
+  "genre": "Mystery / Psychological Thriller / Sci-Fi",
+  "target_audience": "Storytime, Reddit Mystery, Thriller & Sci-Fi",
+  "logline": "A young man wakes up in a world where everyone has completely forgotten he exists—until he meets a girl who has been waiting 11 years for him to wake up.",
+  "world_rules": [
+    "A cosmic quantum decay causes people to vanish from human memory one person at a time.",
+    "Photographs and digital records dynamically rewrite themselves as memory fades.",
+    "Once the last living person who remembers someone forgets them, that person physically disintegrates from the timeline.",
+    "The memory buffer is an antique bookstore shielded with vintage leaded glass."
+  ],
+  "characters": [
+    {
+      "name": "Julian Vance",
+      "role": "Protagonist (Age 19)",
+      "description": "Pragmatic, observant college student who suddenly finds his key no longer fits his family's front door."
+    },
+    {
+      "name": "Maeve Cross",
+      "role": "The Keeper (Age 19)",
+      "description": "An enigmatic girl who lives in the shielded bookstore; remembers Julian with razor-sharp clarity and carries an identical 11-year-old silver compass."
+    }
+  ],
+  "master_story_full": "I woke up on an ordinary Tuesday morning to the smell of my mom's coffee, but when I walked into the kitchen, she looked right through me and screamed for my dad to grab the shotgun. They didn't recognize my face. They didn't recognize my voice. When I showed them the family portrait in the hallway, the space beside my little sister was blank wall. I ran to my best friend's apartment. He opened the door, gave me a confused stare, and told me I had the wrong floor. My social media accounts said 'User not found.' My bank card read 'Invalid account.' By noon, I was wandering through the city center, invisible in plain sight. People bumped into my shoulders and apologized to empty air. Then, rain started pouring, and I ducked under the awning of an antique bookstore called The Brass Needle. Behind the counter sat a girl my age wearing a green coat. She froze, dropped her teacup, and whispered: 'Julian? You finally woke up. I've been holding your name for eleven years.' Maeve pulled me inside and locked the heavy iron bolt. She explained the terrifying truth: our universe runs on an algorithmic memory cache. When the world runs out of timeline memory, it prunes people out of existence. But the deletion isn't instant—it happens in stages. First, acquaintances forget. Then your friends. Then your parents. As long as one living person remembers your name, your physical body remains solid. Maeve opened her notebook and showed me a countdown timer ticking on her desk: 'Memory sync: 98%.' She had been assigned to anchor me when we were eight years old. Then she showed me her other hand. Her fingertips were already turning translucent. She looked into my eyes and said: 'Julian, I didn't save you to escape. I saved you because today... it's my turn to be forgotten, and you are the only one left who knows my name.'",
+  "episodes": [
+    {
+      "part_number": 1,
+      "total_parts": 3,
+      "episode_title": "Part 1: The Kitchen Intruder",
+      "target_duration_sec": 52,
+      "hook": "I woke up in my own bed, walked into the kitchen, and my mother pulled a knife on me.",
+      "narration": "I woke up in my own bed, walked into the kitchen, and my mother pulled a knife on me. She didn't scream my name. She screamed for my dad to call the police because a strange man was in the house. I thought it was an insane prank until my dad charged in with a golf club. His eyes were wide with genuine terror. I backed out the door, yelling my birthday, our dog's name, the scar on my knee. Nothing. I ran to my best friend's apartment three blocks away. He opened the door, squinted at me, and asked if I was selling something. When I pulled out my phone to show our photos, every picture of me had turned into empty background. My bank account said 'invalid identity.' And when people bumped into me on the sidewalk, they apologized to empty air. I was disappearing from reality. But then, on 4th Street, a girl grabbed my arm and whispered: 'Julian? Run. I've been waiting eleven years for you.'",
+      "cliffhanger": "A girl grabbed my arm and whispered: 'Julian? Run. I've been waiting eleven years for you.' Follow for Part 2.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "I woke up in my own bed, walked into the kitchen, and my mother pulled a knife on me."
+        },
+        {
+          "scene_num": 2,
+          "narration": "She screamed for my dad to call the police because a strange man was in the house."
+        },
+        {
+          "scene_num": 3,
+          "narration": "I ran to my best friend's apartment, but when I showed him our photos, every picture was empty background."
+        },
+        {
+          "scene_num": 4,
+          "narration": "I was disappearing from reality. But then a girl grabbed my arm and whispered: 'Julian? Run. I've been waiting eleven years for you.'"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "total_parts": 3,
+      "episode_title": "Part 2: The Brass Needle",
+      "target_duration_sec": 54,
+      "hook": "She dragged me inside an antique bookstore and locked three deadbolts behind us.",
+      "narration": "She dragged me inside an antique bookstore and locked three deadbolts behind us. Her name was Maeve. She knew my middle name, my childhood fear of deep water, and the exact date I broke my collarbone in third grade. I had never seen her face before in my life. She told me our universe has a memory buffer. When timeline memory runs out, the world deletes people one by one. First, strangers forget you. Then friends. Then parents. As long as one single person on Earth remembers your name, your physical body stays solid. The moment the last person forgets... you dissolve into thin air. Maeve opened a brass chest behind the counter. Inside was a silver compass and a handwritten ledger with my name on the cover. 'Eleven years ago,' she whispered, 'I volunteered to be your anchor. But you need to look at my hand right now.'",
+      "cliffhanger": "She held up her hand to the light, and her fingertips were completely see-through. Follow for the finale.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "She dragged me inside an antique bookstore and locked three deadbolts behind us."
+        },
+        {
+          "scene_num": 2,
+          "narration": "She told me our universe has a memory buffer, and when it runs out, the world deletes people one by one."
+        },
+        {
+          "scene_num": 3,
+          "narration": "As long as one single person remembers your name, you stay solid. When the last person forgets, you dissolve."
+        },
+        {
+          "scene_num": 4,
+          "narration": "She held up her hand to the light, and her fingertips were completely see-through."
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "total_parts": 3,
+      "episode_title": "Part 3: The Final Anchor",
+      "target_duration_sec": 56,
+      "hook": "Her fingertips were completely see-through, like stained glass against the sunlight.",
+      "narration": "Her fingertips were completely see-through, like stained glass against the sunlight. Maeve smiled through tears and told me the rest of the rule. An anchor can only preserve someone else by surrendering their own place in the world. For eleven years, while I lived an ordinary life, the world was quietly forgetting her. Her school records had erased. Her family had moved away without her. Today was the deadline. Her memory count was dropping to zero, and the universe was taking her back. 'I didn't bring you here so I could survive, Julian,' she whispered as her wrists began fading into dust. 'I brought you here so that when I disappear, one person in this world will still remember I was real.' I grabbed her hands, held on with everything I had, and screamed her name into the empty shop. And then... the clock struck noon.",
+      "cliffhanger": "The clock struck noon, and in my hands was only her silver compass—engraved with my own handwriting.",
+      "scenes": [
+        {
+          "scene_num": 1,
+          "narration": "Her fingertips were completely see-through, like stained glass against the sunlight."
+        },
+        {
+          "scene_num": 2,
+          "narration": "For eleven years, while I lived an ordinary life, the world was quietly forgetting her instead of me."
+        },
+        {
+          "scene_num": 3,
+          "narration": "'I brought you here so that when I disappear, one person will still remember I was real.'"
+        },
+        {
+          "scene_num": 4,
+          "narration": "The clock struck noon, and in my hands was only her silver compass, engraved with my own handwriting."
+        }
+      ]
+    }
+  ]
+}

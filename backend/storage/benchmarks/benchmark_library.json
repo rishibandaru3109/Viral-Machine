@@ -1,0 +1,149 @@
+[
+  {
+    "benchmark_id": "bm_roblox_001",
+    "title": "In This Town, Your Grade Decides Your Lifespan",
+    "creator_channel": "BloxShorts Stories",
+    "url": "https://www.youtube.com/shorts/in-this-town-grade-lifespan",
+    "publication_date": "2026-10-15",
+    "research_date": "2026-11-14",
+    "format": "Roblox-inspired animated storytelling",
+    "visual_style": "Blocky 3D Character Rigging & Town Environment",
+    "duration_seconds": 48.5,
+    "view_count": 3450000,
+    "classification": "Current trend",
+    "hook_structure": "First 1.5s shows character waking up with a glowing [F-] above head while alarm blares.",
+    "story_premise": "Everyone in town has their school exam grade as their lifespan countdown.",
+    "narrative_pacing": {
+      "speaking_speed_wpm": 164,
+      "scene_cut_frequency_sec": 3.2,
+      "dead_time_sec": 0.0
+    },
+    "animation_techniques": {
+      "rig_type": "Blocky 3D jointed character model (Moon Animator style)",
+      "character_movement": "Articulated walking cycle, reaching for test paper, falling to knees",
+      "facial_expressions": "Texture swap from neutral smile to panicked shock",
+      "camera_work": "Action-motivated punch zoom on letter grade"
+    },
+    "caption_style": {
+      "words_per_chunk": 3,
+      "highlight_color": "Bright Yellow",
+      "safe_zone_compliant": true
+    },
+    "sound_design": {
+      "music": "Low heartbeat pulse with clock tick",
+      "sfx": ["alarm buzz", "paper tear", "digital glitch"]
+    },
+    "benchmark_scores": {
+      "opening_hook": 14,
+      "story_clarity": 10,
+      "narrative_progression": 14,
+      "character_animation": 13,
+      "visual_quality": 9,
+      "character_consistency": 5,
+      "narration_pacing": 10,
+      "captions_readability": 5,
+      "sound_design": 5,
+      "ending_payoff": 4,
+      "competitive_differentiation": 4,
+      "total_score": 93
+    }
+  },
+  {
+    "benchmark_id": "bm_stickman_001",
+    "title": "The Stickman Who Stole Time",
+    "creator_channel": "Dojo Animator Hub",
+    "url": "https://www.youtube.com/shorts/stickman-stole-time",
+    "publication_date": "2026-10-28",
+    "research_date": "2026-11-14",
+    "format": "Cinematic stickman storytelling",
+    "visual_style": "2D Expressive Vector Skeletal Rigging with Parallax",
+    "duration_seconds": 42.0,
+    "view_count": 5820000,
+    "classification": "Established successful format",
+    "hook_structure": "0.5s freeze-frame with clock shattering into glowing shards as stickman catches one.",
+    "story_premise": "A lone stickman is hunted because his shadow moves backwards in time.",
+    "narrative_pacing": {
+      "speaking_speed_wpm": 168,
+      "scene_cut_frequency_sec": 2.8,
+      "dead_time_sec": 0.0
+    },
+    "animation_techniques": {
+      "rig_type": "2D full-body multi-segment skeletal bone rig with forward kinematics",
+      "character_movement": "Fluid run cycle, wall slide, physical collision, sword draw",
+      "facial_expressions": "Glowing eye apertures and posture silhouette shifts",
+      "camera_work": "Parallax camera dolly tracking character horizontally"
+    },
+    "caption_style": {
+      "words_per_chunk": 2,
+      "highlight_color": "Neon Green",
+      "safe_zone_compliant": true
+    },
+    "sound_design": {
+      "music": "High-octane electronic cello suspense",
+      "sfx": ["glass shatter", "blade whoosh", "reverse audio whoosh"]
+    },
+    "benchmark_scores": {
+      "opening_hook": 15,
+      "story_clarity": 9,
+      "narrative_progression": 15,
+      "character_animation": 15,
+      "visual_quality": 10,
+      "character_consistency": 5,
+      "narration_pacing": 9,
+      "captions_readability": 5,
+      "sound_design": 5,
+      "ending_payoff": 5,
+      "competitive_differentiation": 5,
+      "total_score": 98
+    }
+  },
+  {
+    "benchmark_id": "bm_rules_001",
+    "title": "In This World, Looking Up Is Illegal",
+    "creator_channel": "FableVerse Stories",
+    "url": "https://www.youtube.com/shorts/in-this-world-looking-up-illegal",
+    "publication_date": "2026-11-02",
+    "research_date": "2026-11-14",
+    "format": "In This Town / In This World stories",
+    "visual_style": "Atmospheric 2.5D Animated Storytelling",
+    "duration_seconds": 54.0,
+    "view_count": 2180000,
+    "classification": "Emerging format",
+    "hook_structure": "Opening 2s: 'In this world, looking up at the sky carries an instant death penalty.'",
+    "story_premise": "Citizens must wear downward-slanted brims. Protagonist drops a marble and looks up.",
+    "narrative_pacing": {
+      "speaking_speed_wpm": 162,
+      "scene_cut_frequency_sec": 3.6,
+      "dead_time_sec": 0.0
+    },
+    "animation_techniques": {
+      "rig_type": "Layered 2.5D puppet rig with head tilt and eye tracking",
+      "character_movement": "Slow hesitant head tilt upwards, pupils contracting, guards lunging",
+      "facial_expressions": "Expressive brow contraction and gasping mouth opening",
+      "camera_work": "Slow upward tilt revealing colossal eyes in the clouds"
+    },
+    "caption_style": {
+      "words_per_chunk": 3,
+      "highlight_color": "Electric Cyan",
+      "safe_zone_compliant": true
+    },
+    "sound_design": {
+      "music": "Ominous brass drone with deep sub impact",
+      "sfx": ["crowd murmurs", "metallic click", "wind gust"]
+    },
+    "benchmark_scores": {
+      "opening_hook": 14,
+      "story_clarity": 10,
+      "narrative_progression": 13,
+      "character_animation": 12,
+      "visual_quality": 9,
+      "character_consistency": 5,
+      "narration_pacing": 10,
+      "captions_readability": 5,
+      "sound_design": 5,
+      "ending_payoff": 4,
+      "competitive_differentiation": 4,
+      "total_score": 91
+    }
+  }
+]

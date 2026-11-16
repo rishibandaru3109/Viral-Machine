@@ -1,0 +1,71 @@
+[
+  {
+    "id": "char_noah_vance",
+    "name": "Noah Vance",
+    "role": "Paranormal Investigator",
+    "palette": {
+      "skin": "#e8b896",
+      "hair": "#221c19",
+      "eyes": "#d49a37",
+      "coat": "#1e242b",
+      "shirt": "#3a4a58",
+      "pants": "#12151a",
+      "accent": "#10b981"
+    },
+    "body": {
+      "height_scale": 1.0,
+      "head_radius": 52,
+      "torso_width": 64,
+      "torso_height": 95,
+      "limb_thickness": 14
+    },
+    "rig_type": "2d_cinematic_biped",
+    "created_at": "2026-11-15T22:00:00Z"
+  },
+  {
+    "id": "char_elena_cross",
+    "name": "Dr. Elena Cross",
+    "role": "Quantum Physicist",
+    "palette": {
+      "skin": "#f2cbaf",
+      "hair": "#78281f",
+      "eyes": "#38bdf8",
+      "coat": "#e2e8f0",
+      "shirt": "#0f172a",
+      "pants": "#1e293b",
+      "accent": "#0ea5e9"
+    },
+    "body": {
+      "height_scale": 0.95,
+      "head_radius": 48,
+      "torso_width": 56,
+      "torso_height": 88,
+      "limb_thickness": 12
+    },
+    "rig_type": "2d_cinematic_biped",
+    "created_at": "2026-11-15T22:00:00Z"
+  },
+  {
+    "id": "char_mirror_presence",
+    "name": "The Mirror Presence",
+    "role": "Supernatural Anomaly",
+    "palette": {
+      "skin": "#05070a",
+      "hair": "#020305",
+      "eyes": "#f8fafc",
+      "coat": "#090d14",
+      "shirt": "#05070a",
+      "pants": "#020305",
+      "accent": "#8b5cf6"
+    },
+    "body": {
+      "height_scale": 1.08,
+      "head_radius": 54,
+      "torso_width": 60,
+      "torso_height": 105,
+      "limb_thickness": 13
+    },
+    "rig_type": "2d_cinematic_silhouette",
+    "created_at": "2026-11-15T22:00:00Z"
+  }
+]

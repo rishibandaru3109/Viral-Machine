@@ -1,0 +1,50 @@
+[
+  {
+    "id": "env_abandoned_observatory",
+    "name": "Abandoned Mountain Observatory",
+    "genre": "Horror / Mystery",
+    "sky_top": "#090915",
+    "sky_bottom": "#1a1636",
+    "stars": true,
+    "fog_color": "#231f45",
+    "ground_color": "#0c0d14",
+    "lighting_tint": "#818cf8",
+    "structures": [
+      { "type": "dome_arch", "x": 540, "y": 600, "w": 800, "h": 700, "color": "#121324" },
+      { "type": "telescope_pillar", "x": 750, "y": 1100, "w": 180, "h": 820, "color": "#181a30" }
+    ],
+    "particles": "moon_dust"
+  },
+  {
+    "id": "env_underground_archive",
+    "name": "Subterranean Cold-War Archive",
+    "genre": "Psychological Thriller",
+    "sky_top": "#0a0a0b",
+    "sky_bottom": "#181714",
+    "stars": false,
+    "fog_color": "#29241b",
+    "ground_color": "#0f0e0c",
+    "lighting_tint": "#fbbf24",
+    "structures": [
+      { "type": "cabinet_wall", "x": 200, "y": 1000, "w": 350, "h": 900, "color": "#1f1d18" },
+      { "type": "industrial_pipes", "x": 800, "y": 400, "w": 400, "h": 200, "color": "#161513" }
+    ],
+    "particles": "steam_mist"
+  },
+  {
+    "id": "env_quantum_laboratory",
+    "name": "Quantum Singularity Chamber",
+    "genre": "Sci-Fi",
+    "sky_top": "#040810",
+    "sky_bottom": "#0b1a2e",
+    "stars": false,
+    "fog_color": "#0e2947",
+    "ground_color": "#060b14",
+    "lighting_tint": "#38bdf8",
+    "structures": [
+      { "type": "containment_ring", "x": 540, "y": 800, "w": 650, "h": 650, "color": "#13253d" },
+      { "type": "console_banks", "x": 250, "y": 1400, "w": 450, "h": 520, "color": "#0a1726" }
+    ],
+    "particles": "cyan_sparks"
+  }
+]

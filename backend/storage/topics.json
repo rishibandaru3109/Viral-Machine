@@ -1,0 +1,169 @@
+[
+  {
+    "id": "topic_vram_ai_001",
+    "title": "Why AI Models Need So Much VRAM",
+    "short_explanation": "Modern 70B parameter LLMs require massive high-bandwidth memory not just for weights, but for KV caching and activation states.",
+    "topic_category": "hardware_infra",
+    "series": "UNDER THE HOOD",
+    "audience_interest": "Engineers and enthusiasts wonder why consumer 8GB/12GB GPUs cannot run local frontier models without heavy quantization.",
+    "originality_potential": "High — focuses on the math of KV cache memory consumption per token rather than superficial model hype.",
+    "visual_feasibility": "Very High — GPU VRAM memory bars, fp16 vs int4 weight comparisons, context length memory curves.",
+    "commercial_relevance": "Direct relevance to enterprise AI hardware procurement and GPU cloud hosting.",
+    "competition_assessment": "Many videos say 'models are big', but few visualize exact KV-cache allocation math and memory bandwidth bottlenecks.",
+    "source_links": [
+      {
+        "title": "NVIDIA H100 GPU Architecture Whitepaper",
+        "url": "https://www.nvidia.com/en-us/data-center/h100/",
+        "publication_date": "2023-03-22",
+        "is_primary": true
+      },
+      {
+        "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness (Dao et al.)",
+        "url": "https://arxiv.org/abs/2205.14135",
+        "publication_date": "2022-05-27",
+        "is_primary": true
+      },
+      {
+        "title": "Transformer Inference Arithmetic (Kipply)",
+        "url": "https://kipp.ly/transformer-inference-arithmetic/",
+        "publication_date": "2022-10-20",
+        "is_primary": false
+      }
+    ],
+    "publication_date": "2024-01-15",
+    "research_confidence": 0.96,
+    "misinformation_risks": "Low — fundamental hardware architecture and memory arithmetic are mathematically verifiable.",
+    "heuristic_score": 94,
+    "status": "approved",
+    "created_at": "2026-11-14T10:00:00Z",
+    "updated_at": "2026-11-14T15:21:06.880183+00:00"
+  },
+  {
+    "id": "topic_aws_margins_002",
+    "title": "How AWS Actually Makes Money: The Cloud Margin Machine",
+    "short_explanation": "Amazon Web Services generates the majority of Amazon's operating income through proprietary chips (Graviton), high-margin managed services, and egress fees.",
+    "topic_category": "saas_economics",
+    "series": "THE HIDDEN COST",
+    "audience_interest": "Startups and enterprises spend millions on cloud bills without understanding which services drive 70%+ gross margins.",
+    "originality_potential": "High — dissects data transfer egress costs and custom silicon economics using SEC 10-K filings.",
+    "visual_feasibility": "High — animated cost breakdown stacked bars, operating income charts, network egress pricing diagrams.",
+    "commercial_relevance": "Critical for software engineers, CTOs, and founders managing cloud budgets.",
+    "competition_assessment": "Standard coverage is generic business commentary; an engineering lens explains packet routing vs billing reality.",
+    "source_links": [
+      {
+        "title": "Amazon.com, Inc. 2023 Annual Report (SEC Form 10-K)",
+        "url": "https://ir.aboutamazon.com/sec-filings/",
+        "publication_date": "2024-02-02",
+        "is_primary": true
+      },
+      {
+        "title": "AWS Data Transfer Pricing Architecture Documentation",
+        "url": "https://aws.amazon.com/ec2/pricing/on-demand/",
+        "publication_date": "2024-03-01",
+        "is_primary": true
+      }
+    ],
+    "publication_date": "2024-02-15",
+    "research_confidence": 0.95,
+    "misinformation_risks": "Low — figures cross-referenced with public audited financial statements.",
+    "heuristic_score": 91,
+    "status": "discovered",
+    "created_at": "2026-11-14T10:00:00Z"
+  },
+  {
+    "id": "topic_crowdstrike_outage_003",
+    "title": "The Null Pointer That Crashed 8.5 Million Windows Machines",
+    "short_explanation": "How an invalid pointer offset in Falcon Sensor Channel File 291 triggered kernel panic BugCheck 0x50 on Windows systems globally.",
+    "topic_category": "cybersecurity_failures",
+    "series": "ENGINEERING DISASTERS",
+    "audience_interest": "The largest IT outage in history grounded flights, halted hospitals, and cost Fortune 500 companies an estimated $5.4B.",
+    "originality_potential": "High — focuses on Windows kernel driver architecture and C++ memory safety rather than corporate blame.",
+    "visual_feasibility": "Very High — kernel vs user mode memory rings, sensor ring-0 driver flow, memory access violation visualization.",
+    "commercial_relevance": "High interest across cybersecurity, infrastructure reliability, and operating system design.",
+    "competition_assessment": "Mainstream media gave non-technical summaries; technical audience wants exact memory dump breakdown.",
+    "source_links": [
+      {
+        "title": "CrowdStrike Falcon Sensor Root Cause Analysis (Official Technical Report)",
+        "url": "https://www.crowdstrike.com/blog/falcon-update-preliminary-post-incident-review/",
+        "publication_date": "2024-07-24",
+        "is_primary": true
+      },
+      {
+        "title": "Microsoft Windows Architecture: Kernel Security Guidance Update",
+        "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+        "publication_date": "2024-07-20",
+        "is_primary": true
+      }
+    ],
+    "publication_date": "2024-07-25",
+    "research_confidence": 0.98,
+    "misinformation_risks": "Low — fully documented in vendor PIR and crash dump analyses.",
+    "heuristic_score": 96,
+    "status": "discovered",
+    "created_at": "2026-11-14T10:00:00Z"
+  },
+  {
+    "id": "topic_vibe_coding_004",
+    "title": "What Vibe Coding Actually Changes: Technical Debt at 10x Speed",
+    "short_explanation": "Building production software via conversational AI shifts engineering bottlenecks from syntax generation to architecture review, testing, and debugging subtle race conditions.",
+    "topic_category": "programming",
+    "series": "UNDER THE HOOD",
+    "audience_interest": "Every developer is hearing about AI coding assistants and 'vibe coding', but few understand the maintenance cliff.",
+    "originality_potential": "Medium-High — focuses on verification latency, hallucinated dependencies, and security vulnerability density.",
+    "visual_feasibility": "High — code generation velocity vs review time graphs, architecture dependency graph spaghetti visualization.",
+    "commercial_relevance": "Massive enterprise interest as companies evaluate AI developer tooling and code quality impact.",
+    "competition_assessment": "Most commentary is either hype or dismissive; realistic analysis of software lifecycle economics is rare.",
+    "source_links": [
+      {
+        "title": "GitClear Research: Coding on Copilot — 2024 Developer Productivity Study",
+        "url": "https://www.gitclear.com/coding_on_copilot_data_shows_downward_trend_in_code_quality",
+        "publication_date": "2024-01-22",
+        "is_primary": true
+      },
+      {
+        "title": "ACM Queue: Inattentive Code Generation and Verification Bottlenecks",
+        "url": "https://queue.acm.org/",
+        "publication_date": "2024-04-10",
+        "is_primary": false
+      }
+    ],
+    "publication_date": "2024-03-01",
+    "research_confidence": 0.88,
+    "misinformation_risks": "Medium — productivity metrics vary across developer skill levels.",
+    "heuristic_score": 88,
+    "status": "discovered",
+    "created_at": "2026-11-14T10:00:00Z"
+  },
+  {
+    "id": "topic_rust_vs_cpp_005",
+    "title": "Rust vs C++: What Borrow Checking Actually Does at the CPU Level",
+    "short_explanation": "How affine types and the Rust borrow checker compile down to identical machine code as modern C++ with zero runtime overhead.",
+    "topic_category": "programming",
+    "series": "UNDER THE HOOD",
+    "audience_interest": "White House and DARPA recommendations to abandon C/C++ in favor of memory-safe languages sparked intense debate.",
+    "originality_potential": "High — demonstrates compiler AST analysis vs runtime memory representations, proving safety without garbage collection.",
+    "visual_feasibility": "High — stack vs heap memory diagrams, pointer lifetimes, assembly disassembly comparison side-by-side.",
+    "commercial_relevance": "Direct impact on systems programming, operating system kernels (Linux, Windows), and embedded systems.",
+    "competition_assessment": "Most comparisons debate syntax or philosophy; technical viewers want to see what happens to the stack pointers.",
+    "source_links": [
+      {
+        "title": "White House ONCD Report: Back to the Building Blocks: A Path Toward Secure Software",
+        "url": "https://www.whitehouse.gov/oncd/briefing-room/2024/02/26/memory-safety/",
+        "publication_date": "2024-02-26",
+        "is_primary": true
+      },
+      {
+        "title": "Rust Reference: The Rustonomicon — Subtyping and Lifetimes",
+        "url": "https://doc.rust-lang.org/nomicon/lifetimes.html",
+        "publication_date": "2024-01-01",
+        "is_primary": true
+      }
+    ],
+    "publication_date": "2024-02-28",
+    "research_confidence": 0.94,
+    "misinformation_risks": "Low — compiler mechanics are open source and verifiable.",
+    "heuristic_score": 90,
+    "status": "discovered",
+    "created_at": "2026-11-14T10:00:00Z"
+  }
+]
